@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore an Unreal Engine 5 colony simulator through gameplay, Blueprint graphs, the original snowman mesh and four Russian university presentations.">
+    <title>Snowman Colony · Unreal Engine project</title>
+    <link rel="icon" href="images/snowman.webp" type="image/webp">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="nav wrap">
+        <a class="wordmark" href="#">Snowman Colony</a>
+        <nav aria-label="Project navigation">
+          <a href="#game">Gameplay</a>
+          <a href="#presentations">Presentations</a>
+          <a href="https://github.com/daktotakoymesh/shite/tree/shite1.1">Source ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-inner">
+          <div class="intro">
+            <p class="kicker">Unreal Engine 5</p>
+            <h1>Snowman<br>
+              <em>Colony</em>
+            </h1>
+            <p class="lede">Lay out a settlement. Its snowmen decide who carries the timber, who finishes the building, and when to stop for a meal.</p>
+            <a class="hero-link" href="#presentations">Explore the presentations <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <figure class="portrait">
+            <img src="images/snowman.webp" alt="The project's snowman model, with a black top hat, snow body, carrot nose and two stick arms." width="1080" height="1140">
+            <figcaption>Original Blender mesh   <a href="images/wireframe.webp">View wireframe ↗</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="game" id="game">
+        <div class="wrap">
+          <div class="section-intro">
+            <h2>Inside the colony</h2>
+            <p>A building starts as a footprint. The simulation turns it into deliveries, work positions, labour and, finally, a finished structure.</p>
+          </div>
+          <div class="gallery">
+            <figure>
+              <a href="images/colony.webp" aria-label="Open full settlement screenshot">
+                <img src="images/colony.webp" width="1230" height="799" alt="A demonstration settlement with a workbench, garden and stockpile around a road crossing.">
+              </a>
+              <figcaption>
+                <strong>A settlement in play</strong>The road network affects travel time. Stations keep their output in a physical pile that workers can collect.</figcaption>
+            </figure>
+            <figure>
+              <a href="images/construction.webp" aria-label="Open full construction screenshot">
+                <img src="images/construction.webp" width="1380" height="820" alt="Two workers at separate cells beside a building. The inspector shows six materials delivered and construction in progress.">
+              </a>
+              <figcaption>
+                <strong>Two workers, one site</strong>Each worker reserves a place to stand. Both contribute to the building’s shared construction progress.</figcaption>
+            </figure>
+          </div>
+          <figure class="blueprint">
+            <div>
+              <h3>How a worker picks a job</h3>
+              <p>The manager compares reachable jobs by priority, then by travel time. A reservation keeps the chosen work position available while the worker walks there.</p>
+              <a href="images/job-search.webp">Inspect the full graph ↗</a>
+            </div>
+            <a href="images/job-search.webp" aria-label="Open the full FindJobForWorker Blueprint">
+              <img src="images/job-search.webp" alt="The full FindJobForWorker Blueprint with candidate evaluation, comparison, and assignment paths.">
+            </a>
+          </figure>
+        </div>
+      </section>
+      <section id="presentations" class="library">
+        <div class="wrap">
+          <div class="section-intro">
+            <h2>Presentations</h2>
+            <p>Four illustrated talks in Russian. Open the PDF to read or present it. The editable PowerPoint includes speaker notes.</p>
+          </div>
+          <div class="talks">
+            <article>
+              <div class="talk-heading">
+                <p class="subject">Project overview</p>
+                <h3>A day in the colony</h3>
+              </div>
+              <p>Follow a player’s building order through hauling, construction, food production and a worker’s break.</p>
+              <div class="files">
+                <a href="decks/general.pdf">Read PDF</a>
+                <a href="decks/general.pptx" download>PowerPoint ↓</a>
+              </div>
+            </article>
+            <article>
+              <div class="talk-heading">
+                <p class="subject">Game architecture</p>
+                <h3>The Blueprint framework</h3>
+              </div>
+              <p>Trace class ownership, job contracts, building discovery and the lifecycle of a construction site.</p>
+              <div class="files">
+                <a href="decks/architecture.pdf">Read PDF</a>
+                <a href="decks/architecture.pptx" download>PowerPoint ↓</a>
+              </div>
+            </article>
+            <article>
+              <div class="talk-heading">
+                <p class="subject">Artificial intelligence for games</p>
+                <h3>Decisions on a grid</h3>
+              </div>
+              <p>Examine weighted A*, priorities, personal needs and the reservations that let workers share a job site.</p>
+              <div class="files">
+                <a href="decks/ai.pdf">Read PDF</a>
+                <a href="decks/ai.pptx" download>PowerPoint ↓</a>
+              </div>
+            </article>
+            <article>
+              <div class="talk-heading">
+                <p class="subject">Game development and digital graphics</p>
+                <h3>From mesh to game</h3>
+              </div>
+              <p>Inspect the original snowman’s topology, material assignments and silhouette, then see how the game communicates state.</p>
+              <div class="files">
+                <a href="decks/graphics.pdf">Read PDF</a>
+                <a href="decks/graphics.pptx" download>PowerPoint ↓</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="run">
+        <div class="wrap run-inner">
+          <div>
+            <h2>Run the project</h2>
+            <p>Open <code>shite.uproject</code> from the <a href="https://github.com/daktotakoymesh/shite/tree/shite1.1">shite1.1 branch</a> in Unreal Engine 5.8.2. Press Play on the default map. The screenshots show an example settlement you can build from the starting supplies.</p>
+          </div>
+          <dl>
+            <div>
+              <dt>R</dt>
+              <dd>Rotate the placement preview</dd>
+            </div>
+            <div>
+              <dt>B</dt>
+              <dd>Cancel placement</dd>
+            </div>
+            <div>
+              <dt>T</dt>
+              <dd>Cycle 1×, 2×, 4× and 8× speed</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>Snowman Colony</span>
+        <a href="https://github.com/daktotakoymesh/shite">GitHub repository ↗</a>
+      </div>
+    </footer>
+  </body>
+</html>
