@@ -1,19 +1,19 @@
-# Snowman Colony
+# Colony Simulator
 
-[![Snowman Colony — the project's original snowman, shown in its game materials](showcase/images/banner.jpg)](https://daktotakoymesh.github.io/shite/)
+[![Colony Simulator, with the character model in its game materials](showcase/images/banner.jpg)](https://daktotakoymesh.github.io/shite/)
 
-A small colony simulator built in Unreal Engine 5. The player plans the settlement on a grid. Snowmen choose their own work, carry finite supplies, share construction sites, and stop to eat or sleep. Gameplay runs in Blueprints. The repository also contains the original Blender-exported character mesh and the Python scripts used for editor tests.
+A colony simulator built in Unreal Engine 5. The player places buildings on a grid. Agents choose jobs, deliver supplies, share construction sites, and stop to eat or sleep. Gameplay runs in Blueprints. The original character mesh is included in FBX format.
 
 **[Visit the project showcase](https://daktotakoymesh.github.io/shite/) · [Open the playable project branch](https://github.com/daktotakoymesh/shite/tree/shite1.1)**
 
 ## Presentations
 
-Four university talks in Russian. The PDFs open in the browser. The editable PowerPoint files include speaker notes.
+Four presentations in Russian. The PDFs open in the browser. The editable PowerPoint files include speaker notes.
 
 | Presentation | What it covers | Read | Edit |
 | --- | --- | --- | --- |
 | Project overview | Follow a building order through delivery, construction and the daily life of a colonist. | [PDF](showcase/decks/general.pdf) | [PowerPoint](showcase/decks/general.pptx) |
-| Game architecture in Unreal Engine 5 | Blueprint class ownership, job contracts, building registration and runtime verification. | [PDF](showcase/decks/architecture.pdf) | [PowerPoint](showcase/decks/architecture.pptx) |
+| Game architecture in Unreal Engine 5 | Blueprint class responsibilities, job contracts and how new buildings enter the placement menu. | [PDF](showcase/decks/architecture.pdf) | [PowerPoint](showcase/decks/architecture.pptx) |
 | AI for games | Weighted A*, job priorities, work positions, resource reservations and personal needs. | [PDF](showcase/decks/ai.pdf) | [PowerPoint](showcase/decks/ai.pptx) |
 | Digital graphics and the 2D/3D workflow | The Blender mesh, silhouette, topology, material groups and visual feedback in Unreal. | [PDF](showcase/decks/graphics.pdf) | [PowerPoint](showcase/decks/graphics.pptx) |
 
@@ -43,4 +43,4 @@ The inspector tracks delivered materials and labour separately. Each hauler rese
 2. Open `shite.uproject` in **Unreal Engine 5.8.2** and press **Play** on the default map.
 3. Choose a building, press **R** to rotate it and click a free tile to place it. **B** cancels placement. **T** cycles simulation speed through 1×, 2×, 4× and 8×.
 
-A new session starts with two snowmen and two material piles. The screenshots show a demonstration settlement assembled during play.
+A new session starts with two agents and two material piles. The screenshots show a settlement built during play.
